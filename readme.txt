@@ -1,6 +1,6 @@
                                    GLB Strip
 
-                                  Version 0.5.3.1
+                                  Version 0.5.4
 
                          This software was made by Popov Evgeniy Alekseyevich
 
@@ -12,7 +12,7 @@ Windows Vista or higher for 64-bit systems
 The program description.
 
 This program is a graphic shell for Demonator and Galactix fuse.
-Put the executable files of these tools in the GLB Strip directory before the first start.
+Put the executable files of these tools to the GLB Strip directory before the first start.
 
 License.
 
@@ -54,3 +54,4 @@ Version history.
 0.5.2: The small changes.
 0.5.3: The program has been adapted to the new version of Demonator and Galactix fuse.
 0.5.3.1: The documentation has been updated.
+0.5.4: The program has been adapted to the new version of Demonator and Galactix fuse.
